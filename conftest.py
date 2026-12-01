@@ -10,6 +10,12 @@ def driver():
 
     options = webdriver.ChromeOptions()
 
+    options.add_experimental_option("prefs", {
+        "profile.password_manager_leak_detection": False,
+        "credentials_enable_service": False,
+        "profile.password_manager_enabled": False
+    })
+
     if os.getenv("CI"):
 
         options.add_argument("--headless=new")
