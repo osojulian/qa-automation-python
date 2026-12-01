@@ -1,6 +1,7 @@
 # QA Automation Framework with Python
 
 ![API tests](https://github.com/osojulian/qa-automation-python/actions/workflows/api-tests.yml/badge.svg)
+![UI tests](https://github.com/osojulian/qa-automation-python/actions/workflows/ui-tests.yml/badge.svg)
 
 
 Automated tests built with Python and pytest:
