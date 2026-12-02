@@ -1,13 +1,14 @@
 from selenium.webdriver.common.by import By
 from pages.base_page import BasePage
 
+
 class LoginPage(BasePage):
 
     # Page URL and locators
-    URL = 'https://www.saucedemo.com/'
-    USERNAME = (By.ID, 'user-name')
-    PASSWORD = (By.ID, 'password')
-    LOGIN_BUTTON = (By.ID, 'login-button')
+    URL = "https://www.saucedemo.com/"
+    USERNAME = (By.ID, "user-name")
+    PASSWORD = (By.ID, "password")
+    LOGIN_BUTTON = (By.ID, "login-button")
     ERROR_MESSAGE = (By.CSS_SELECTOR, "h3[data-test='error']")
 
     def open(self):
@@ -27,4 +28,3 @@ class LoginPage(BasePage):
     def get_error_message(self):
 
         return self.get_text(self.ERROR_MESSAGE)
-

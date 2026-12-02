@@ -85,6 +85,6 @@ qa-automation-python/
 - [x] UI tests: checkout negative cases (missing information)
 - [x] API tests with `requests` against [Restful-Booker](https://restful-booker.herokuapp.com/): CRUD with token auth and fixtures
 - [ ] UI tests with Playwright
-- [ ] HTML test reports
+- [ ] HTML test reportss
 - [x] CI pipeline with GitHub Actions
 - [ ] Linting with Ruff
