@@ -18,7 +18,7 @@ class BasePage:
 
     def type(self, locator, text):
 
-        self.find(locator).send_keys(text)
+        self.find(locator).clear().send_keys(text)
 
     def get_text(self, locator):
 
