@@ -5,7 +5,7 @@ class LoginPage:
 
     def __init__(self, page: Page):
 
-        self.page = Page
+        self.page = page
         self.username = self.page.locator("#user-name")
         self.password = self.page.locator("#password")
         self.login_button = self.page.locator("#login-button")
