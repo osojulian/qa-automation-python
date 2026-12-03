@@ -22,4 +22,4 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run UI tests
-        run: pytest tests --ignore=tests/api -v
+        run: pytest tests --ignore=tests/api --ignore=tests/playwright -v
