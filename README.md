@@ -2,6 +2,7 @@
 
 ![API tests](https://github.com/osojulian/qa-automation-python/actions/workflows/api-tests.yml/badge.svg)
 ![UI tests](https://github.com/osojulian/qa-automation-python/actions/workflows/ui-tests.yml/badge.svg)
+![Playwright tests](https://github.com/osojulian/qa-automation-python/actions/workflows/playwright-tests.yml/badge.svg)
 
 
 Automated tests built with Python and pytest:
@@ -102,6 +103,6 @@ qa-automation-python/
 - [x] CI pipeline with GitHub Actions
 - [x] Playwright UI tests: login (positive and parametrized negative cases)
 - [ ] Playwright UI tests: inventory, cart and checkout
-- [ ] CI pipeline for Playwright tests
+- [x] CI pipeline for Playwright tests
 - [ ] HTML test reports
 - [ ] Linting with Ruff
