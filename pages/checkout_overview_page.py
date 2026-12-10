@@ -10,7 +10,7 @@ class CheckoutOverviewPage(BasePage):
 
     def get_product_names(self):
 
-        products = self.driver.find_elements(*self.NAME_PRODUCT)
+        products = self.find_all(self.NAME_PRODUCT)
 
         return [product.text for product in products]
 
