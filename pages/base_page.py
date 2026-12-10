@@ -23,3 +23,8 @@ class BasePage:
     def get_text(self, locator):
 
         return self.find(locator).text
+
+    def find_all(self, locator):
+
+        return self.wait.until(EC.visibility_of_all_elements_located(locator))
+
