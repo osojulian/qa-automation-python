@@ -28,7 +28,6 @@ class InventoryPage(BasePage):
         remove_cart = (By.CSS_SELECTOR, f"[data-test='remove-{product}']")
         self.click(remove_cart)
 
-
     def go_to_cart(self):
 
         self.click(self.CART_LINK)
