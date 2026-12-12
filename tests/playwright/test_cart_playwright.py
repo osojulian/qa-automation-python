@@ -12,7 +12,7 @@ def test_product_appears_in_cart(inventory_page):
     expect(cart_page.product_name).to_have_text(["Sauce Labs Bike Light"])
 
 
-def test_two_product_appear_in_cart(inventory_page):
+def test_two_products_appear_in_cart(inventory_page):
 
     inventory_page.add_product_to_cart("sauce-labs-bike-light")
 
