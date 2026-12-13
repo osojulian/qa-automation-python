@@ -2,6 +2,7 @@ from selenium.webdriver.common.by import By
 from pages.checkout_complete_page import CheckoutCompletePage
 from pages.base_page import BasePage
 
+
 class CheckoutOverviewPage(BasePage):
 
     # Locators
@@ -19,4 +20,3 @@ class CheckoutOverviewPage(BasePage):
         self.click(self.FINISH_BUTTON)
 
         return CheckoutCompletePage(self.driver)
-
