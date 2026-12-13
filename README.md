@@ -102,7 +102,7 @@ qa-automation-python/
 - [x] API tests with `requests` against [Restful-Booker](https://restful-booker.herokuapp.com/): CRUD with token auth and fixtures
 - [x] CI pipeline with GitHub Actions
 - [x] Playwright UI tests: login (positive and parametrized negative cases)
-- [ ] Playwright UI tests: inventory, cart and checkout
+- [x] Playwright UI tests: inventory, cart and checkout (full flow and missing-information cases)
 - [x] CI pipeline for Playwright tests
 - [ ] HTML test reports
 - [ ] Linting with Ruff
