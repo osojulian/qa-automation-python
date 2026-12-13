@@ -16,6 +16,11 @@ def test_checkout_with_valid_info(inventory_page):
     checkout_overview_page = checkout_page.go_to_checkout_overview()
 
     expect(checkout_overview_page.product_name).to_have_text(
-            ["Sauce Labs Bike Light", "Sauce Labs Bolt T-Shirt"]
-        )
+        ["Sauce Labs Bike Light", "Sauce Labs Bolt T-Shirt"]
+    )
 
+    checkout_complete_page = checkout_overview_page.go_to_checkout_complete()
+
+    expect(checkout_complete_page.complete_header).to_have_text(
+        "Thank you for your order!"
+    )
