@@ -19,7 +19,7 @@ class CheckoutPage:
         self.last_name.fill(last_name)
         self.postal_code.fill(postal_code)
 
-    def go_to_checkout_overview(self):
+    def continue_checkout(self):
 
         self.continue_button.click()
         return CheckoutOverviewPage(self.page)
