@@ -16,3 +16,6 @@ __pycache__/
 
 # Test reports
 reports/
+
+# Playwright test results
+test-results/
