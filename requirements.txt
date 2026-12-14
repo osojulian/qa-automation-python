@@ -16,6 +16,7 @@ Pygments==2.21.0
 PySocks==1.7.1
 pytest==9.2.0
 pytest-base-url==2.1.0
+pytest-html==4.2.0
 pytest-playwright==0.10.0
 python-slugify==9.2.0
 requests==2.34.2

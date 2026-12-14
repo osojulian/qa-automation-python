@@ -13,3 +13,9 @@ __pycache__/
 
 # Editor settings
 .vscode/
+
+# Test reports
+reports/
+
+# Playwright test results
+test-results/

@@ -25,4 +25,18 @@ jobs:
         run: playwright install chromium --with-deps
 
       - name: Run UI Playwright tests
-        run: pytest tests/playwright -v
+        run: pytest tests/playwright -v --html=reports/report.html --self-contained-html --tracing=retain-on-failure
+
+      - name: Upload HTML report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-html-report
+          path: reports/report.html
+
+      - name: Upload Playwright trace
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-trace
+          path: test-results/
