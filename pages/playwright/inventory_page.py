@@ -4,7 +4,6 @@ from pages.playwright.cart_page import CartPage
 
 
 class InventoryPage:
-
     def __init__(self, page: Page):
 
         self.page = page

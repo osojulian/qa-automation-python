@@ -5,7 +5,6 @@ from pages.checkout_overview_page import CheckoutOverviewPage
 
 
 class CheckoutPage(BasePage):
-
     # locators
     FIRST_NAME = (By.ID, "first-name")
     LAST_NAME = (By.ID, "last-name")

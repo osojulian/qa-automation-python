@@ -2,7 +2,6 @@ import requests
 
 
 class BookingApi:
-
     URL = "https://restful-booker.herokuapp.com"
 
     def get_bookings(self):

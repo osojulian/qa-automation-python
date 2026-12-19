@@ -4,7 +4,6 @@ from pages.base_page import BasePage
 
 
 class CheckoutCompletePage(BasePage):
-
     # Locator
     COMPLETE_HEADER = (By.CSS_SELECTOR, "[data-test='complete-header']")
 

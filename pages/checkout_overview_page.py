@@ -5,7 +5,6 @@ from pages.checkout_complete_page import CheckoutCompletePage
 
 
 class CheckoutOverviewPage(BasePage):
-
     # Locators
     NAME_PRODUCT = (By.CSS_SELECTOR, "[data-test='inventory-item-name']")
     FINISH_BUTTON = (By.ID, "finish")

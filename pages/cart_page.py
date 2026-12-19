@@ -5,7 +5,6 @@ from pages.checkout_page import CheckoutPage
 
 
 class CartPage(BasePage):
-
     # Locators
     NAME_PRODUCT = (By.CSS_SELECTOR, "[data-test='inventory-item-name']")
     CHECKOUT_BUTTON = (By.CSS_SELECTOR, "[data-test='checkout']")
