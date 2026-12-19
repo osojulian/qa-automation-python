@@ -1,6 +1,7 @@
 from selenium.webdriver.common.by import By
-from pages.checkout_complete_page import CheckoutCompletePage
+
 from pages.base_page import BasePage
+from pages.checkout_complete_page import CheckoutCompletePage
 
 
 class CheckoutOverviewPage(BasePage):

@@ -1,4 +1,5 @@
 from playwright.sync_api import Page
+
 from pages.playwright.checkout_page import CheckoutPage
 
 

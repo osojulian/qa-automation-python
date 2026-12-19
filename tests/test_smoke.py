@@ -1,5 +1,6 @@
 from selenium.webdriver.common.by import By
 
+
 def test_login_logo_shows_swag_labs(driver):
 
     # Set the parameters for the tests
@@ -7,7 +8,7 @@ def test_login_logo_shows_swag_labs(driver):
 
     # Go to the URL
     driver.get(URL)
-    
+
     # Find the logo
     logo = driver.find_element(By.CLASS_NAME, "login_logo")
 

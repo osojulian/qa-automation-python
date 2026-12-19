@@ -1,6 +1,7 @@
 from selenium.webdriver.common.by import By
-from pages.cart_page import CartPage
+
 from pages.base_page import BasePage
+from pages.cart_page import CartPage
 
 
 class InventoryPage(BasePage):

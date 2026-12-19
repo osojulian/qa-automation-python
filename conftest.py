@@ -1,8 +1,10 @@
 import os
+
 import pytest
 from selenium import webdriver
-from pages.login_page import LoginPage
+
 from pages.inventory_page import InventoryPage
+from pages.login_page import LoginPage
 
 
 @pytest.fixture

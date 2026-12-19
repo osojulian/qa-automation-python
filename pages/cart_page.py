@@ -1,6 +1,8 @@
 from selenium.webdriver.common.by import By
-from pages.checkout_page import CheckoutPage
+
 from pages.base_page import BasePage
+from pages.checkout_page import CheckoutPage
+
 
 class CartPage(BasePage):
 

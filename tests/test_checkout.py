@@ -1,5 +1,6 @@
 import pytest
 
+
 @pytest.mark.parametrize('first_name, last_name, postal_code, expected_message', [
         ('', 'Test', '55439', 'Error: First Name is required'),
         ('Test', '', '55439', 'Error: Last Name is required'),
