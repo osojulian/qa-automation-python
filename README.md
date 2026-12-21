@@ -1,5 +1,6 @@
 # QA Automation Framework with Python
 
+![Lint](https://github.com/osojulian/qa-automation-python/actions/workflows/lint.yml/badge.svg)
 ![API tests](https://github.com/osojulian/qa-automation-python/actions/workflows/api-tests.yml/badge.svg)
 ![UI tests](https://github.com/osojulian/qa-automation-python/actions/workflows/ui-tests.yml/badge.svg)
 ![Playwright tests](https://github.com/osojulian/qa-automation-python/actions/workflows/playwright-tests.yml/badge.svg)
@@ -21,6 +22,7 @@ A test automation framework built with Python and pytest, covering UI and API te
 - **pytest fixtures** for setup and teardown, and **parametrized tests** for negative cases.
 - **CI pipelines** with GitHub Actions: each suite runs on every push and pull request to `main`.
 - **Test reports and traces:** an HTML report on every Playwright run, and Playwright traces when a test fails.
+- **Code quality:** linting and formatting with Ruff, enforced in CI.
 
 ## Tech Stack
 
@@ -30,13 +32,14 @@ A test automation framework built with Python and pytest, covering UI and API te
 - Playwright (`pytest-playwright`)
 - requests
 - pytest-html
+- Ruff
 - GitHub Actions
 
 ## Project Structure
 
 ```
 qa-automation-python/
-├── .github/workflows/    # CI pipelines: API, Selenium UI and Playwright UI tests
+├── .github/workflows/    # CI pipelines: lint, API, Selenium UI and Playwright UI tests
 ├── api/                  # API clients: one class per resource (BookingApi)
 ├── pages/                # Selenium Page Objects: locators and actions for each page
 │   └── playwright/       # Playwright Page Objects
@@ -45,6 +48,7 @@ qa-automation-python/
 │   │   └── conftest.py   # API fixtures (payload, credentials, token)
 │   └── playwright/       # Playwright UI test cases
 ├── conftest.py           # Shared Selenium fixtures (WebDriver setup and teardown)
+├── pyproject.toml        # Ruff configuration (linting and formatting rules)
 ├── pytest.ini            # pytest configuration (base URL for Playwright tests)
 ├── requirements.txt      # Project dependencies
 └── README.md
@@ -102,6 +106,21 @@ The base URL for the Playwright tests is set in `pytest.ini`. To run them agains
 pytest tests/playwright --base-url https://your-environment.example.com
 ```
 
+## Code Quality
+
+The project uses [Ruff](https://docs.astral.sh/ruff/) for linting and formatting. The rules are defined in `pyproject.toml`.
+
+```bash
+# Check the code for errors and import order
+ruff check .
+
+# Check the formatting without changing any file
+ruff format --check .
+
+# Apply the formatting
+ruff format .
+```
+
 ## Test Reports
 
 To generate an HTML report locally:
@@ -114,10 +133,11 @@ Then open `reports/report.html` in your browser.
 
 ## Continuous Integration
 
-Each suite has its own GitHub Actions workflow, triggered on every push and pull request to `main`:
+Each suite, plus the lint checks, has its own GitHub Actions workflow, triggered on every push and pull request to `main`:
 
 | Workflow | What it runs |
 |---|---|
+| `lint.yml` | Ruff linting and formatting checks |
 | `api-tests.yml` | API tests |
 | `ui-tests.yml` | Selenium UI tests in headless Chrome |
 | `playwright-tests.yml` | Playwright UI tests, with an HTML report and traces |
@@ -153,4 +173,4 @@ The Playwright workflow uploads two artifacts:
 - [x] GitHub Actions pipelines for API, Selenium and Playwright tests
 - [x] HTML test reports
 - [x] Playwright traces for failed tests
-- [ ] Linting and formatting with Ruff
+- [x] Linting and formatting with Ruff
