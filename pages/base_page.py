@@ -1,8 +1,8 @@
-from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+from selenium.webdriver.support.ui import WebDriverWait
+
 
 class BasePage:
-
     def __init__(self, driver, timeout=10):
 
         self.driver = driver
@@ -27,4 +27,3 @@ class BasePage:
     def find_all(self, locator):
 
         return self.wait.until(EC.visibility_of_all_elements_located(locator))
-

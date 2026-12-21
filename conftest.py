@@ -1,8 +1,10 @@
 import os
+
 import pytest
 from selenium import webdriver
-from pages.login_page import LoginPage
+
 from pages.inventory_page import InventoryPage
+from pages.login_page import LoginPage
 
 
 @pytest.fixture
@@ -10,14 +12,16 @@ def driver():
 
     options = webdriver.ChromeOptions()
 
-    options.add_experimental_option("prefs", {
-        "profile.password_manager_leak_detection": False,
-        "credentials_enable_service": False,
-        "profile.password_manager_enabled": False
-    })
+    options.add_experimental_option(
+        "prefs",
+        {
+            "profile.password_manager_leak_detection": False,
+            "credentials_enable_service": False,
+            "profile.password_manager_enabled": False,
+        },
+    )
 
     if os.getenv("CI"):
-
         options.add_argument("--headless=new")
         options.add_argument("--window-size=1920,1080")
 

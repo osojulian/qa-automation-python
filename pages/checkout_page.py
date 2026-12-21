@@ -1,9 +1,10 @@
 from selenium.webdriver.common.by import By
-from pages.checkout_overview_page import CheckoutOverviewPage
+
 from pages.base_page import BasePage
+from pages.checkout_overview_page import CheckoutOverviewPage
+
 
 class CheckoutPage(BasePage):
-
     # locators
     FIRST_NAME = (By.ID, "first-name")
     LAST_NAME = (By.ID, "last-name")

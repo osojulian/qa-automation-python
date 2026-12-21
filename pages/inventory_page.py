@@ -1,10 +1,10 @@
 from selenium.webdriver.common.by import By
-from pages.cart_page import CartPage
+
 from pages.base_page import BasePage
+from pages.cart_page import CartPage
 
 
 class InventoryPage(BasePage):
-
     # Locators
     BADGE_CART = (By.CSS_SELECTOR, "[data-test='shopping-cart-badge']")
     CART_LINK = (By.CSS_SELECTOR, "[data-test='shopping-cart-link']")
@@ -19,7 +19,6 @@ class InventoryPage(BasePage):
         badges = self.driver.find_elements(*self.BADGE_CART)
 
         if len(badges) == 0:
-
             return 0
         else:
             return int(badges[0].text)

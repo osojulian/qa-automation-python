@@ -1,9 +1,9 @@
 from playwright.sync_api import Page
+
 from pages.playwright.checkout_overview_page import CheckoutOverviewPage
 
 
 class CheckoutPage:
-
     def __init__(self, page: Page):
 
         self.page = page

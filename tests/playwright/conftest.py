@@ -1,8 +1,8 @@
 import pytest
 from playwright.sync_api import Page
 
-from pages.playwright.login_page import LoginPage
 from pages.playwright.inventory_page import InventoryPage
+from pages.playwright.login_page import LoginPage
 
 
 @pytest.fixture

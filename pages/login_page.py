@@ -1,9 +1,9 @@
 from selenium.webdriver.common.by import By
+
 from pages.base_page import BasePage
 
 
 class LoginPage(BasePage):
-
     # Page URL and locators
     URL = "https://www.saucedemo.com/"
     USERNAME = (By.ID, "user-name")

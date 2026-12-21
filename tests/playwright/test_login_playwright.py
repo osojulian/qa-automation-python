@@ -1,6 +1,8 @@
-import pytest
 import re
+
+import pytest
 from playwright.sync_api import Page, expect
+
 from pages.playwright.login_page import LoginPage
 
 
