@@ -1,10 +1,22 @@
 import os
 
 import pytest
+from dotenv import load_dotenv
 from selenium import webdriver
 
 from pages.inventory_page import InventoryPage
 from pages.login_page import LoginPage
+
+load_dotenv()
+
+
+@pytest.fixture
+def sauce_credentials():
+
+    username = os.getenv("SAUCE_USERNAME")
+    password = os.getenv("SAUCE_PASSWORD")
+
+    return {"username": username, "password": password}
 
 
 @pytest.fixture
@@ -36,12 +48,12 @@ def driver():
 
 
 @pytest.fixture
-def inventory_page(driver):
+def inventory_page(driver, sauce_credentials):
 
     login_page = LoginPage(driver)
 
     login_page.open()
 
-    login_page.login("standard_user", "secret_sauce")
+    login_page.login(sauce_credentials["username"], sauce_credentials["password"])
 
     return InventoryPage(driver)
