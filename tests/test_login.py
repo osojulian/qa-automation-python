@@ -3,13 +3,13 @@ import pytest
 from pages.login_page import LoginPage
 
 
-def test_login_successful(driver):
+def test_login_successful(driver, sauce_credentials):
 
     login_page = LoginPage(driver)
 
     login_page.open()
 
-    login_page.login("standard_user", "secret_sauce")
+    login_page.login(sauce_credentials["username"], sauce_credentials["password"])
 
     assert "inventory.html" in driver.current_url
 

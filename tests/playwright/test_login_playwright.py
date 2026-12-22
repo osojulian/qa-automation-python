@@ -6,13 +6,13 @@ from playwright.sync_api import Page, expect
 from pages.playwright.login_page import LoginPage
 
 
-def test_login_successful(page: Page):
+def test_login_successful(page: Page, sauce_credentials):
 
     login_page = LoginPage(page)
 
     login_page.open()
 
-    login_page.login("standard_user", "secret_sauce")
+    login_page.login(sauce_credentials["username"], sauce_credentials["password"])
 
     expect(page).to_have_url(re.compile(r".*inventory\.html"))
 

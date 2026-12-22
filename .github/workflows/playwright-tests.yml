@@ -25,6 +25,9 @@ jobs:
         run: playwright install chromium --with-deps
 
       - name: Run UI Playwright tests
+        env:
+          SAUCE_USERNAME: ${{ secrets.SAUCE_USERNAME }}
+          SAUCE_PASSWORD: ${{ secrets.SAUCE_PASSWORD }}
         run: pytest tests/playwright -v --html=reports/report.html --self-contained-html --tracing=retain-on-failure
 
       - name: Upload HTML report

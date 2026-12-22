@@ -84,6 +84,14 @@ qa-automation-python/
    playwright install chromium
    ```
 
+4. Create a `.env` file from the template and fill in the credentials:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+   The test credentials are public demo accounts: SauceDemo (`standard_user` / `secret_sauce`) and Restful-Booker (`admin` / `password123`).
+
 ## Running the Tests
 
 ```bash
@@ -141,6 +149,8 @@ Each suite, plus the lint checks, has its own GitHub Actions workflow, triggered
 | `api-tests.yml` | API tests |
 | `ui-tests.yml` | Selenium UI tests in headless Chrome |
 | `playwright-tests.yml` | Playwright UI tests, with an HTML report and traces |
+
+The credentials are stored as **GitHub Secrets** and passed to each workflow as environment variables. Each workflow only receives the secrets it needs.
 
 The Playwright workflow uploads two artifacts:
 
