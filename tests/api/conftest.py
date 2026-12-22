@@ -1,3 +1,5 @@
+import os
+
 import pytest
 
 from api.booking_api import BookingApi
@@ -17,7 +19,10 @@ def payload():
 
 @pytest.fixture
 def credentials():
-    return {"username": "admin", "password": "password123"}
+    return {
+        "username": os.getenv("BOOKER_USERNAME"),
+        "password": os.getenv("BOOKER_PASSWORD"),
+    }
 
 
 @pytest.fixture
